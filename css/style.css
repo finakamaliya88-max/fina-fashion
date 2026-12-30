@@ -1,0 +1,434 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F1E5D5;
+    color: #483625;}
+
+header {
+    background-color: #72583e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-family: 'Playfair Display', serif;}
+
+header p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-top: 5px;}
+
+nav {
+    background-color: #c9b59a;
+    text-align: center;
+    padding: 15px;}
+
+nav a {
+    color: #4B3621;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;} 
+
+nav a:hover {
+    color: #A67B5B;
+    border-bottom: 2px solid #A67B5B;
+    padding-bottom: 5px;}   
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #F1E5D5;
+    animation: fadeIn 1.5s ease}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 15px;}
+
+.hero p {
+    font-size: 16px;
+    color: #6B5140;}
+.hero-description {
+    max-width: 600px;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #8B735F;
+    font-style: normal;}
+    
+/* Mengatur tombol Lihat Koleksi */
+.btn {
+    display: inline-block;
+    background-color: #4B3621;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;}
+
+/* Efek ketika tombol disentuh kursor */
+.btn:hover {
+    background-color: #A67B5B;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(75, 54, 33, 0.2);}
+
+.about {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ccbba5;}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 20px;}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;}
+/* Mengatur bagian layanan */
+.services {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #F1E5D5;}
+.services h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 30px;}
+.service-item {
+    background-color: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 8px;}
+.service-item h3 {
+    color: #4B3621;
+    font-family: 'Playfair Display', serif;}
+/* Mengatur bagian koleksi */
+.collection {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #F1E5D5;}
+.collection h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 30px;}
+.collection-item {
+    background-color: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 8px;}
+.collection-item h3 {
+    color: #4B3621;
+    font-family: 'Playfair Display', serif;}
+.collection-item {
+    transition: all 0.4s ease;}
+
+.collection-item:hover {
+    transform: translateY(-12px) scale(1.04);
+    box-shadow: 0 12px 25px rgba(75, 54, 33, 0.25);
+    background-color: #faf8f5;}
+/* Mengatur bagian galeri */
+.gallery {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #F1E5D5;
+}
+
+.gallery h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.gallery-item {
+    background-color: white;
+    padding: 80px 20px;
+    border-radius: 8px;
+    color: #4B3621;
+}
+/* Mengatur tampilan halaman booking */
+.booking {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #F1E5D5;
+}
+
+.booking h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.booking p {
+    color: #6B5140;
+    margin-bottom: 30px;}
+/* Mengatur kotak form booking */
+.booking-form {
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: left;}
+/* Mengatur tulisan label pada form */
+.booking-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #4B3621;}
+/* Mengatur kolom input dan pilihan */
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #D6C2AD;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;}
+/* Mengatur tinggi kolom pesan */
+.booking-form textarea {
+    height: 120px;
+    resize: vertical;}
+/* Mengatur tombol kirim booking */
+.booking-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4B3621;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;}
+.booking-form button:hover {
+    background-color: #A67B5B;}
+/* Efek saat kolom form dipilih */
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    outline: none;
+    border: 1px solid #A67B5B;
+    box-shadow: 0 0 5px rgba(166, 123, 91, 0.4);}
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 30px auto;}
+/* Font khusus halaman Tentang */
+.about {
+    font-family: 'Lora', serif;
+    line-height: 1.8;
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 25px;
+    text-align: center;
+    background-color: #F8F1E7;}
+.about h2,
+.about h3 {
+    font-family: 'Playfair Display', serif;
+    color: #4B3621;}
+.about p {
+    color: #6B5140;
+    text-align: justify;
+    margin-bottom: 20px;}
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;}
+.about h3 {
+    font-size: 26px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;}
+    /* Mengatur susunan foto galeri */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 30px auto;}
+
+/* Mengatur ukuran foto */
+.gallery-container img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;}
+/* Mengatur setiap kategori galeri */
+.gallery-category {margin-top: 50px;}
+
+/* Mengatur judul kategori */
+.gallery-category h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: #4B3621;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 1px;}
+/* Efek saat foto galeri disentuh kursor */
+.gallery-container img {
+    transition: all 0.4s ease;
+    cursor: pointer;}
+.gallery-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(75, 54, 33, 0.25);}
+/* Mengatur tautan pada halaman koleksi */
+.collection-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;}
+/* Efek hover pada koleksi yang bisa diklik */
+.collection-link:hover .collection-item {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(75, 54, 33, 0.2);
+    background-color: #FFF9F0;}
+.collection-link .collection-item {
+    transition: all 0.3s ease;}
+/* Mengatur tampilan untuk layar HP */
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 13px;}
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 10px;}
+
+    .gallery-container img { height: 220px;}
+
+    .collection-item {margin: 15px;}
+
+    .booking-form {padding: 20px;}
+/* Mengatur tampilan untuk layar HP */
+@media (max-width: 600px) {
+        .collection-item img {
+        height: 220px;}
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 13px;}
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 10px;}
+    .gallery-container img {height: 220px;}
+    .collection-item {margin: 15px;}
+    .booking-form {box-shadow: 0 8px 20px rgba(75, 54, 33, 0.12);
+        padding: 20px;}
+    .about {padding: 30px 15px;}
+.about h2 {font-size: 27px;}
+.about-image {width: 100%;}}}
+    /* Mengatur bagian footer */
+footer {
+    background-color: #4B3621;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 13px;
+    margin-top: 40px;}
+footer p {margin: 8px;
+    line-height: 1.8;}
+.contact-info {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #E8D8C3;
+    border-radius: 10px;
+    text-align: center;}
+
+.contact-info h3 {
+    font-family: 'Playfair Display', serif;
+    color: #4B3621;}
+
+.contact-info p {
+    color: #6B5140;
+    line-height: 1.8;}
+.contact-info {
+    transition: all 0.3s ease;}
+
+.contact-info:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(75, 54, 33, 0.2);}
+/* Mengatur foto studio butik */
+.about-image {
+    width: 80%;
+    max-width: 750px;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(75, 54, 33, 0.2);
+    transition: all 0.4s ease;
+    cursor: pointer;}
+
+/* Efek saat kursor diarahkan ke foto */
+.about-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 25px rgba(75, 54, 33, 0.3);}
+
+.image-caption {
+    text-align: center;
+    font-size: 14px;
+    font-style: italic;
+    color: #6B5140;
+    margin-top: -15px;
+    margin-bottom: 35px;}
+
+.about ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    color: #6B5140;
+    padding-left: 25px;}
+
+@keyframes fadeIn {
+    from {opacity: 0;
+        transform: translateY(20px);}
+    to {opacity: 1;
+        transform: translateY(0);}}
+.hero .btn {
+    display: inline-block;
+    background-color: #4B3621;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;}
+
+.hero .btn:hover {
+    background-color: #A67B5B;
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(75, 54, 33, 0.2);}
+/* Mengatur logo pada halaman Beranda */
+.hero-logo {
+    width: 130px;
+    height: auto;
+    display: block;
+    margin: 0 auto 25px;}
+.collection-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease;}
+
+.collection-item:hover img {
+    transform: scale(1.03);}
